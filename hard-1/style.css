@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  font-family: "Montserrat", sans-serif;
+  background-color: #fcf4ee;
+  color: #1f1f1f;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+main {
+  width: 100%;
+  padding-bottom: 30px;
+}
+
+nav {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  border-bottom: 1px solid #eadfd8;
+}
+
+.logo h1 {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #e65d00;
+}
+
+.nav-links {
+  display: flex;
+  gap: 55px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 25px;
+  font-size: 18px;
+}
+
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 60px;
+  gap: 20px;
+}
+
+.left {
+  width: 22%;
+}
+
+.new {
+  color: #e65d00;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.heading {
+  font-size: 4rem;
+  line-height: 0.95;
+  font-weight: 800;
+}
+
+.heading span {
+  color: #e65d00;
+}
+
+.heading-2 {
+  margin-top: 20px;
+  font-size: 2.3rem;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background-color: #ddd;
+  margin: 25px 0;
+}
+
+.heading-3 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.para {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.description button {
+  margin-top: 15px;
+  border: none;
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item h4 {
+  font-size: 13px;
+}
+
+.center {
+  width: 56%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.center img {
+  width: 100%;
+  max-width: 700px;
+  object-fit: contain;
+}
+
+.jacket-features {
+  display: flex;
+  gap: 50px;
+  margin-top: 10px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.feature i {
+  font-size: 18px;
+}
+
+.right {
+  width: 22%;
+}
+
+.size-section {
+  text-align: center;
+}
+
+.size-section h2 {
+  margin-bottom: 20px;
+}
+
+.sizes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.sizes button {
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 12px;
+  background-color: #eee3db;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sizes button:nth-child(2) {
+  background-color: #e65d00;
+  color: white;
+}
+
+.size-guide {
+  text-decoration: none;
+  color: #222;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.color-section {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.colors {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card,
+.active-card {
+  text-align: center;
+}
+
+.card img,
+.active-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 15px;
+  background-color: #eee3db;
+}
+
+.active-card img {
+  border: 2px solid #e65d00;
+}
+
+.card p,
+.active-card p {
+  margin-top: 5px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+.wishlist,
+.bag {
+  width: 100%;
+  padding: 16px;
+  border-radius: 35px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wishlist {
+  background: transparent;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.bag {
+  background-color: #e65d00;
+  border: none;
+  color: white;
+}
+
+.features {
+  width: calc(100% - 120px);
+  margin: 20px auto;
+  background-color: #f6eee8;
+  border: 1px solid #eadfd8;
+  border-radius: 20px;
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.feature-card {
+  flex: 1;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.feature-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+.text h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.text p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.bottom-info {
+  width: calc(100% - 120px);
+  margin: auto;
+  background-color: #f6eee8;
+  border: 1px solid #eadfd8;
+  border-radius: 20px;
+  display: flex;
+  padding: 20px;
+}
+
+.info-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.info-box i {
+  font-size: 25px;
+  color: #e65d00;
+}
+
+.info-box h4 {
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.info-box p {
+  font-size: 11px;
+  color: #666;
+}
